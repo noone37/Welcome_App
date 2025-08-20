@@ -1,0 +1,42 @@
+
+services:
+  ms-manager-dev:
+    image: ms-manager-dev:alpine
+    container_name: ms-manager-dev
+    networks:
+      - managed-simulators
+    depends_on:
+      - ms-database
+    ports:
+      - 29093:9093
+    working_dir: /app
+    volumes:
+      - .:/app
+      # - ./mvnw:/app/mvnw
+      # - ./.mvn:/app/.mvn
+      # - ./pom.xml:/app/pom.xml
+      # - ./entrypoint.sh:/app/entrypoint.sh
+      # - ./src:/app/src
+      # - ./logs:/app/logs
+    entrypoint: ["./entrypoint.sh"]
+
+
+  ms-database:
+    image: postgres:17.5-alpine3.21
+    container_name: ms-database
+    networks:
+      - managed-simulators
+    volumes:
+      - ./ms-database:/var/lib/postgresql/data
+    ports:
+      - 54321:5432
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=managed-simulators
+      - PGDATA=/var/lib/postgresql/data
+
+
+networks:
+  managed-simulators:
+    driver: bridge

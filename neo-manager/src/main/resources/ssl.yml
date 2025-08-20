@@ -1,0 +1,9 @@
+server:
+  ssl:
+    enabled: 'true'
+    key-alias: neo_manager
+    key-store: classpath:keystore.p12
+    key-store-type: PKCS12
+    key-store-password: netconf123#
+  port: '9093'
+  forward-headers-strategy: native

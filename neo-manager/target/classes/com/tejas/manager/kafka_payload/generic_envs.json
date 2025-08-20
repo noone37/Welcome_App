@@ -1,0 +1,13 @@
+{
+    
+    "BASE_NAME": "tejas-generic",
+    "SERVER_IP": "192.168.121.2",
+    "PORT": "831",
+    "CONNECTION_TYPE": "SSH",
+    "SSH_AUTHENTICATION_TYPE": "1",
+    "SSH_USERNAME": "netconf",
+    "SSH_PASSWORD": "netconf",
+    "SFTP_IP": "192.168.121.2",
+    "EMS_IP": "192.168.121.3"
+
+}

@@ -1,0 +1,20 @@
+spring:
+  kafka:
+    admin:
+      auto-create: true
+kafka:
+  bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:192.168.121.2:29092}
+  topics:
+    agent-request: agent-request
+    agent-response: agent-response
+  # producer:
+  #   key-serializer: org.apache.kafka.common.serialization.StringSerializer
+  #   value-serializer: org.springframework.kafka.support.serializer.StringSerializer
+  consumer:
+    group-id:
+      agent: agent2manager-group
+      client: client2manager-group
+    # group-ids:
+    #   agent-task: sbs-group
+    #   agent-reply: sbs-group
+    #   agent-request: sbs-group

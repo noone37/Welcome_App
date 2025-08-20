@@ -1,0 +1,17 @@
+spring:
+  # cloud:
+  #   azure:
+  #     active-directory:
+  #       enabled: true
+  #       profile:
+  #         tenant-id: ${TENANT_ID}
+  #       credential:
+  #         client-id: ${CLIENT_ID}
+  #         client-secret: ${CLIENT_SECRET}
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${ISSUER_URI}
+          audiences: ${AUDIENCES}

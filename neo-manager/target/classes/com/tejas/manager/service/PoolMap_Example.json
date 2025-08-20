@@ -1,0 +1,27 @@
+{
+    "agentDTO": {
+        "agentName": "Agent-1",
+        "agentIp": "192.168.121.2"
+    },
+    "includedRange": [{
+        "ipRangeList": [
+            {"start": "1.1.1.1", "end": "1.1.1.3"}
+        ],
+        "portRangeList": [
+            {"start": "8300", "end": "8302"}
+        ]
+    }, {
+        "ipRangeList": [
+            {"start": "192.168.1.1", "end": "192.168.1.254"},
+            {"start": "192.168.2.1", "end": "192.168.2.254"}
+        ],
+        "portRangeList": [
+            {"start": "8400", "end": "8403"}
+        ]
+    }],
+
+    "excludedRange": {
+        "ipRangeList": ["1.1.1.1", "1.1.1.2"],
+        "portRangeList": ["8301"]
+    }
+}

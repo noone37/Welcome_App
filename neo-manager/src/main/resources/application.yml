@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: neo-manager
+  config:
+    import: classpath:ssl.yml,classpath:azure_ad.yml,classpath:db.yml,classpath:kafka.yml,classpath:devtools.yml
+
+  # security:
+  #   oauth2:
+  #     resourceserver:
+  #       jwt:
+  #         secret: gsimeu1f3wbc6qjzvxl5h4kt2yroandp
+    # user:
+    #   name: nconf
+    #   password: nconf
+

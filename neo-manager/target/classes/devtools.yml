@@ -1,0 +1,33 @@
+# logging:
+#   level:
+#     org:
+#       apache:
+#         kafka: WARN
+#         kafka.clients.admin: DEBUG
+#       springframework:
+#         security:
+#           nodeValue: DEBUG
+#           oauth2: DEBUG
+#         boot:
+#           devtools: DEBUG
+#         kafka:
+#           core:
+#             KafkaTemplate: DEBUG
+#             KafkaAdmin: DEBUG
+#     kafka: WARN
+#   file:
+#     name: /app/logs/springboot.logs
+
+spring:
+  devtools:
+    restart:
+      additional-paths: src/main/java
+      enabled: 'true'
+    remote:
+      secret: mysecret
+    livereload:
+      enabled: 'true'
+
+logging:
+  level:
+    org.springframework.boot.context.config: INFO
